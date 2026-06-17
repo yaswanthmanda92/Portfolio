@@ -924,9 +924,19 @@
     .exp-card { grid-template-columns: 1fr; }
     .exp-meta { border-right: none; border-bottom: 1px solid var(--border); padding-right: 0; padding-bottom: 1.5rem; }
     .projects-grid { grid-template-columns: 1fr; }
+    /* Reset any span-2 inline styles — a 1-column grid can't span 2 columns */
+    .project-card { grid-column: span 1 !important; }
     .edu-card { flex-direction: column; }
     .edu-gpa { text-align: left; }
     .about-grid { grid-template-columns: 1fr; }
+    /* Reduce excessive vertical padding on mobile */
+    section { padding: 4rem 5vw; }
+    #contact { padding: 5rem 5vw; }
+    /* Prevent CTA buttons from overflowing narrow screens */
+    .hero-cta { flex-direction: column; align-items: flex-start; }
+    .btn-primary, .btn-ghost { width: 100%; text-align: center; }
+    /* Prevent long tech-stack text from overflowing */
+    .hero-stack { word-break: break-word; }
   }
 </style>
 </head>
